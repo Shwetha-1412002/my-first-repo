@@ -5,3 +5,6 @@ This section was added in a feature branch. Branches let you work on new ideas w
 ## Contributing
 Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
 # my-first-repo
+---
+## Course Completion
+This project was managed from start to finish as part of the Git & GitHub Essentials course.
